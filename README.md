@@ -49,12 +49,15 @@ I'm **Pratyay**, a Computer Science & Information Technology graduate who enjoys
 
 My interests sit at the intersection of **software development, artificial intelligence, machine learning, and problem solving**. I also enjoy exploring research-oriented problems where technology can be used to solve practical challenges. I am on the way of building a massive repository of coding problems for competitive programming. Check it out under my repository - **LeetCode-DSA**.
 
-* 🎓 **B.Tech in Computer Science & Information Technology**
 * 🤖 Exploring **Artificial Intelligence & Machine Learning**
 * 🔐 Worked with **Federated Learning & Privacy-Preserving ML**
-* 🌱 Always learning, building, breaking, and improving
 
 <br/>
+
+## 🏆 Career Achievements
+
+- 🚀 **TCS** — Selected as :- Systems Engineer (Grade C1)
+- 💻 **Infosys** — Selected as :- Specialist Programmer
 
 ## 🧭 What I'm into
 
@@ -99,38 +102,6 @@ My interests sit at the intersection of **software development, artificial intel
 </div>
 
 <br/>
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 🏆 Career Achievements
-
-- 🚀 **TCS** — Selected as :- Systems Engineer (Grade C1)
-- 💻 **Infosys** — Selected as :- Specialist Programmer
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ## 📊 GitHub Stats
 
