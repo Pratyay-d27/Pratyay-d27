@@ -100,6 +100,76 @@ My interests sit at the intersection of **software development, artificial intel
 
 <br/>
 
+
+
+
+
+
+
+
+
+<!-- CAREER MILESTONES -->
+<h2 align="center">🏆 Career Milestones | Offers Unlocked</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Hard+work+turns+into+opportunities+%F0%9F%9A%80;Two+milestones+along+the+journey+%E2%9C%A8;The+best+is+yet+to+come+%F0%9F%94%A5" />
+</p>
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/01-UNLOCKED-2563EB?style=for-the-badge" />
+
+<br/><br/>
+
+<h2>🚀 TCS</h2>
+
+<h3>Systems Engineer</h3>
+
+<img src="https://img.shields.io/badge/Grade-C1-2563EB?style=flat-square" />
+<img src="https://img.shields.io/badge/Digital_Cadre-8B5CF6?style=flat-square" />
+
+</td>
+
+<td align="center" width="50%">
+
+<img src="https://img.shields.io/badge/02-UNLOCKED-7C3AED?style=for-the-badge" />
+
+<br/><br/>
+
+<h2>💻 Infosys</h2>
+
+<h3>Specialist Programmer</h3>
+
+<img src="https://img.shields.io/badge/OFFER-SECURED-7C3AED?style=flat-square" />
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1e3a8a,50:6d28d9,100:0f172a&height=65&section=header&text=2%20Offers%20%7C%20One%20Journey%20%7C%20Endless%20Possibilities&fontSize=17&fontColor=ffffff&animation=fadeIn" width="90%" />
+
+</div>
+
+<br/>
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 📊 GitHub Stats
 
 <div align="center">
