@@ -118,8 +118,8 @@ My interests sit at the intersection of **software development, artificial intel
 <table>
 <tr>
 <td align="center" width="50%">
-<h3>🚀 TCS</h3>
-<strong>Systems Engineer</strong>
+<h3>💻 TCS</h3>
+<strong>Systems Engineer Grade C1</strong>
 </td>
 <td align="center" width="50%">
 <h3>💻 Infosys</h3>
