@@ -111,24 +111,13 @@ My interests sit at the intersection of **software development, artificial intel
 
 
 
+
 ## 🏆 Career Achievements
 
-<div align="center">
+- 🚀 **TCS** — Selected as :- Systems Engineer (Grade C1)
+- 💻 **Infosys** — Selected as :- Specialist Programmer
 
-<table>
-<tr>
-<td align="center" width="50%">
-<h3>💻 TCS</h3>
-<strong>Systems Engineer Grade C1</strong>
-</td>
-<td align="center" width="50%">
-<h3>💻 Infosys</h3>
-<strong>Specialist Programmer</strong>
-</td>
-</tr>
-</table>
 
-</div>
 
 
 
