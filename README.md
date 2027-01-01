@@ -14,7 +14,9 @@ Here are some ideas to get you started:
 -->
 
 
- 
+
+
+ <!--
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:2563eb,100:7c3aed&height=230&section=header&text=Hello%2C%20I'm%20Pratyay!&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%"/>
@@ -133,3 +135,4 @@ My interests sit at the intersection of **software development, artificial intel
 </div>
 
 
+-->
